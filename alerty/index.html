@@ -31,7 +31,8 @@ function pokaz(d){
   const a=el('article');a.style.setProperty('--k',kolor);a.append(el('h2',n));
   const s=el('p',opis);s.className='stan';a.append(s);
   if(stary&&x.komunikaty.length)a.append(el('small','Poniższe komunikaty mogą być nieaktualne.'));
-  for(const k of x.komunikaty){const t=el('details');t.append(el('summary',k.tytul));t.append(el('p',czysty(k.tresc)||k.skrot));t.append(el('small','Ważny: '+(k.od||'?')+' – '+(k.do||'?')));a.append(t)}
+  const grupy=new Map();for(const k of x.komunikaty){if(!grupy.has(k.tytul))grupy.set(k.tytul,[]);grupy.get(k.tytul).push(k)}
+  for(const [tytul,lista] of grupy){const t=el('details');t.append(el('summary',lista.length>1?tytul+' ('+lista.length+')':tytul));for(const k of lista){t.append(el('p',czysty(k.tresc)||k.skrot));t.append(el('small','Ważny: '+(k.od||'?')+' – '+(k.do||'?')))}a.append(t)}
   w.append(a)}
  document.getElementById('o').textContent=d?'Ostatni odczyt: '+new Date(d.odczyt).toLocaleString('pl-PL'):'Nie udało się odczytać danych.';
 }
