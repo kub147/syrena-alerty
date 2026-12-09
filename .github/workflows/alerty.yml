@@ -1,76 +1,67 @@
 name: Alerty RSO
-# GitHub uruchamia harmonogram rzadziej niż co 5 minut (zwykle co 10-17), dlatego jedno uruchomienie
-# robi trzy odczyty co ok. 4 minuty. Pauza po wysłaniu pakietu: lista artefaktów odświeża się z opóźnieniem.
+# Readings go to the orphan branch "dane" (one force-pushed commit), read via raw.githubusercontent.com.
+# Pages deployments reuse the commit SHA, so publishing every reading through Pages served stale data.
+# GitHub runs the schedule less often than every 5 minutes (usually 10-17), so one run takes three readings.
 on:
   schedule:
     - cron: "*/5 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: false
 jobs:
-  publikuj:
+  dane:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
-    environment:
-      name: github-pages
-      url: ${{ steps.p1.outputs.page_url }}
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: dane
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - run: cd alerty && python3 -m unittest
+      - name: Three readings, each pushed to branch "dane"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            rm -rf out && mkdir out
+            if python3 alerty/pobierz.py out/alerty.json; then
+              (
+                cd out
+                git init -q -b dane
+                git add -A
+                git -c user.name="github-actions[bot]" \
+                    -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                    commit -q -m "Update RSO reading"
+                git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dane
+              ) && ok=1 || echo "push $i failed"
+            else
+              echo "reading $i failed"
+            fi
+            if [ "$i" -lt 3 ]; then sleep 230; fi
+          done
+          test "$ok" = 1
+  strona:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Odczyt 1
-        run: |
-          rm -rf strona && mkdir strona && cp alerty/index.html strona/
-          python3 alerty/pobierz.py strona/alerty.json
+      - run: rm -rf strona && mkdir strona && cp alerty/index.html strona/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: strona
-          name: strona-1
-      - run: sleep 15
-      - name: Publikacja 1
-        id: p1
+      - id: deploy
         uses: actions/deploy-pages@v4
-        continue-on-error: true
-        with:
-          artifact_name: strona-1
-      - run: sleep 210
-      - name: Odczyt 2
-        run: |
-          rm -rf strona && mkdir strona && cp alerty/index.html strona/
-          python3 alerty/pobierz.py strona/alerty.json
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: strona
-          name: strona-2
-      - run: sleep 15
-      - name: Publikacja 2
-        id: p2
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-        with:
-          artifact_name: strona-2
-      - run: sleep 210
-      - name: Odczyt 3
-        run: |
-          rm -rf strona && mkdir strona && cp alerty/index.html strona/
-          python3 alerty/pobierz.py strona/alerty.json
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: strona
-          name: strona-3
-      - run: sleep 15
-      - name: Publikacja 3
-        id: p3
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-        with:
-          artifact_name: strona-3
-      - name: Czy udała się choć jedna publikacja
-        run: test "${{ steps.p1.outcome }}" = success -o "${{ steps.p2.outcome }}" = success -o "${{ steps.p3.outcome }}" = success

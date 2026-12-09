@@ -18,6 +18,7 @@ Sprawdź <a href="https://www.gov.pl/web/rcb" target="_blank" rel="noopener">RCB
 const STANY={zagrozenie:['Zagrożenie z powietrza – znajdź bezpieczne miejsce, stosuj się do poleceń służb','#c62828'],
 gotowosc:['Podniesiona gotowość – śledź komunikaty','#ef6c00'],inny:['Inny komunikat','#c9a100'],
 brak_komunikatu:['Brak komunikatu w RSO','#9aa3ad'],brak_danych:['Brak danych – sprawdź RCB','#111']};
+const DANE='https://raw.githubusercontent.com/kub147/syrena-alerty/dane/alerty.json';
 const CW=new URLSearchParams(location.search).get('cwiczenie')==='1';
 const el=(t,x)=>{const e=document.createElement(t);e.textContent=x||'';return e};
 const czysty=x=>new DOMParser().parseFromString(x||'','text/html').body.textContent;
@@ -36,7 +37,7 @@ function pokaz(d){
 }
 async function odswiez(){
  if(CW){document.getElementById('cw').hidden=false;return pokaz({odczyt:new Date().toISOString(),wojewodztwa:{podkarpackie:{status:'zagrozenie',komunikaty:[{tytul:'ĆWICZENIE – przykładowy komunikat',tresc:'ĆWICZENIE. Tak wyglądałby system podczas alertu. To nie jest prawdziwy alert.',od:'ćwiczenie',do:'ćwiczenie'}]},lubelskie:{status:'gotowosc',komunikaty:[{tytul:'ĆWICZENIE – podniesiona gotowość',tresc:'ĆWICZENIE. To nie jest prawdziwy alert.',od:'ćwiczenie',do:'ćwiczenie'}]}}})}
- try{const r=await fetch('alerty.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;pokaz(await r.json())}catch(e){pokaz(null)}
+ try{const r=await fetch(DANE+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;pokaz(await r.json())}catch(e){pokaz(null)}
 }
 odswiez();setInterval(odswiez,60e3);
 </script></body></html>

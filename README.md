@@ -3,6 +3,9 @@
 Moduł projektu studenckiego WebGIS (AGH, GO_26, Jakub Wilk). Co kilka minut odczytuje publiczne komunikaty
 Regionalnego Systemu Ostrzegania dla woj. podkarpackiego i lubelskiego i publikuje je jako stronę.
 
+Odczyty trafiają na gałąź `dane` (`alerty.json`, `alerty.geojson`), czytane przez
+`https://raw.githubusercontent.com/kub147/syrena-alerty/dane/alerty.json`. Strona na Pages zawiera tylko `index.html`.
+
 **Nie zastępuje komunikatów służb.** Odczyt starszy niż 20 minut jest pokazywany jako „brak danych”.
 Tryb pokazowy: `?cwiczenie=1` (wyraźnie oznaczony).
 
