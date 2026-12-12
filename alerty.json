@@ -1,0 +1,112 @@
+{
+ "odczyt": "2026-12-12T20:32:05+01:00",
+ "zrodlo": "RSO, komunikaty.tvp.pl",
+ "wojewodztwa": {
+  "podkarpackie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "podkarpackie, zlewnia Sanu od ujścia Wiaru, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody na obszarze zlewni Sanu od ujścia Wiaru spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-11 13:00:00",
+     "do": "2027-01-30 09:25:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "podkarpackie, zlewnia Wisłoki od ujścia Jasiołki, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wisłoki od ujścia Jasiołki spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-08 10:18:00",
+     "do": "2026-12-31 09:22:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "podkarpackie, Wisła od ujścia Wisłoki do ujścia Sanu, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na odcinku Wisły od ujścia Wisłoki do ujścia Sanu spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-08 10:17:00",
+     "do": "2026-12-31 09:21:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "podkarpackie, Wisła od ujścia Dunajca do ujścia Wisłoki, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na odcinku Wisły od ujścia Dunajca do ujścia Wisłoki, spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-07 09:52:00",
+     "do": "2027-01-31 23:59:00"
+    }
+   ]
+  },
+  "lubelskie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Strefa buforowa przed PG Koroszczyn",
+     "skrot": "Na PG Koroszczyn trwa buforowanie kolejki do m. Zalesie (pow. bialski) - 10 km.",
+     "tresc": "Na PG w Koroszczyn trwa buforowanie kolejki na wyjazd z RP do miejscowości m. Zalesie (pow. bialski) - 10 km, czas oczekiwania ok. 21 godz. W kolejce oczekuje 640 samochodów ciężarowych.",
+     "od": "2026-12-12 19:43:00",
+     "do": "2026-12-13 10:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "ALERT RCB ZAKOŃCZENIE",
+     "skrot": "UWAGA! Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski.",
+     "tresc": "UWAGA! Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski.\r\nDotyczy powiatów: \r\nwłodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, łukowski, Biała Podlaska, bialski, rycki, radzyński, parczewski, lubartowski",
+     "od": "2026-12-12 19:31:00",
+     "do": "2026-12-12 21:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "susza hydrologiczna",
+     "skrot": "susza hydrologiczna- zlewnia Sanu od ujścia Wiaru (lubelskie).",
+     "tresc": "susza hydrologiczna- zlewnia Sanu od ujścia Wiaru (lubelskie). W związku z występującymi niskimi przepływami wody na obszarze zlewni Sanu od ujścia Wiaru spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-11 09:55:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Strefa buforowa przed PG Hrebenne",
+     "skrot": "Na PG w Hrebennem trwa buforowanie kolejki do miejscowości Lubycza Królewska (pow. tomaszowski) 8 km.",
+     "tresc": "Na PG w Hrebennem trwa buforowanie kolejki na wyjazd z RP do miejscowości Lubycza Królewska (pow. tomaszowski) - 8 km, czas oczekiwania ok. 15 godz. W kolejce oczekuje 220 samochodów ciężarowych.",
+     "od": "2026-12-11 07:33:00",
+     "do": "2026-12-13 10:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zl. Wieprza od zb. Nielisz do ujścia Bystrzycy (wraz ze zlewnią Bystrzycy), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wieprza od zb. Nielisz do ujścia Bystrzycy (wraz ze zlewnią Bystrzycy),Wyżnicy i przyrzecza Wisły, spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-07 13:10:00",
+     "do": "2026-12-31 00:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Wieprza wraz ze zb. Nielisz, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wieprza wraz ze zbiornikiem Nielisz spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:52:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Bugu od ujścia Uherki do Krzyczewa, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody na obszarze zlewni Bugu od ujścia Uherki do Krzyczewa spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zlewnia Bugu do ujścia Uherki (wraz ze zlewnią Uherki), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Bugu do ujścia Uherki (wraz ze zlewnią Uherki), spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    }
+   ]
+  }
+ }
+}
