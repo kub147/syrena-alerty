@@ -1,0 +1,88 @@
+{
+ "odczyt": "2026-12-19T15:02:15+01:00",
+ "zrodlo": "RSO, komunikaty.tvp.pl",
+ "wojewodztwa": {
+  "podkarpackie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Silny wiatr",
+     "skrot": "Woj. podkarpackie, IMGW-PIB wydał ostrzeżenie pierwszego stopnia o silnym wietrze",
+     "tresc": "Województwo podkarpackie powiaty: bieszczadzki, brzozowski, jasielski, Krosno, krośnieński, leski, przemyski i sanocki. \r\nPrognozuje się wystąpienie silnego wiatru o średniej prędkości 30 do 40 km/h, w porywach do 75 km/h, z południa.",
+     "od": "2026-12-19 08:28:00",
+     "do": "2026-12-19 20:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "podkarpackie, zlewnia Sanu od ujścia Wiaru, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody na obszarze zlewni Sanu od ujścia Wiaru spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-11 13:00:00",
+     "do": "2027-01-30 09:25:00"
+    }
+   ]
+  },
+  "lubelskie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Utrudnienie na dk S12s, w m.  Garbów.",
+     "skrot": "Utrudnienie na dk S12s, w m.  Garbów.  Zablokowany jeden pas ruchu.",
+     "tresc": "Na dk S12s, w m.  Garbów (odcinek drogi ograniczony rozpoznawalnymi miejscowościami:   węzeł Nałęczów - węzeł Jastków) doszło do  uderzenia samochodem osobowym w bariery przy pasie rozdziału jezdni. Zablokowany jeden pas ruchu.  Policja kieruje ruch na prawy pas ruchu jezdni do Lublina, informacja o zdarzeniu wyświetlana na znakach zmiennej treści na odcinku poprzedzającym. Przewidywany czas utrudnienia (h): 2.",
+     "od": "2026-12-19 14:33:00",
+     "do": "2026-12-19 16:45:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "PSG w Hrebenne",
+     "skrot": "- PSG w Hrebennem czas oczekiwania na wyjazd z RP 13 godz./200 pojazdów. Trwa buforowanie kolejki do m. Lubycza Królewska (pow. tomaszowski), 13 km.",
+     "tresc": "- PSG w Hrebennem czas oczekiwania na wyjazd z RP 13 godz./200 pojazdów. Trwa buforowanie kolejki do m. Lubycza Królewska (pow. tomaszowski), 13 km.",
+     "od": "2026-12-19 14:31:00",
+     "do": "2026-12-19 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "susza hydrologiczna",
+     "skrot": "susza hydrologiczna- zlewnia Sanu od ujścia Wiaru (lubelskie).",
+     "tresc": "susza hydrologiczna- zlewnia Sanu od ujścia Wiaru (lubelskie). W związku z występującymi niskimi przepływami wody na obszarze zlewni Sanu od ujścia Wiaru spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-11 09:55:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zl. Wieprza od zb. Nielisz do ujścia Bystrzycy (wraz ze zlewnią Bystrzycy), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wieprza od zb. Nielisz do ujścia Bystrzycy (wraz ze zlewnią Bystrzycy),Wyżnicy i przyrzecza Wisły, spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-07 13:10:00",
+     "do": "2026-12-31 00:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Wieprza wraz ze zb. Nielisz, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wieprza wraz ze zbiornikiem Nielisz spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:52:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Bugu od ujścia Uherki do Krzyczewa, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody na obszarze zlewni Bugu od ujścia Uherki do Krzyczewa spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zlewnia Bugu do ujścia Uherki (wraz ze zlewnią Uherki), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Bugu do ujścia Uherki (wraz ze zlewnią Uherki), spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    }
+   ]
+  }
+ }
+}
