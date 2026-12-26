@@ -1,0 +1,48 @@
+{
+ "odczyt": "2026-12-26T14:37:50+01:00",
+ "zrodlo": "RSO, komunikaty.tvp.pl",
+ "wojewodztwa": {
+  "podkarpackie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Gęsta mgła",
+     "skrot": "Woj. podkarpackie, IMGW-PIB wydał ostrzeżenie pierwszego stopnia o silnych mgłach",
+     "tresc": "Województwo podkarpackie powiaty: bieszczadzki, leski, mielecki, przemyski, Przemyśl, sanocki, Tarnobrzeg i tarnobrzeski. \r\nPrognozuje się gęste mgły, w zasięgu których widzialność będzie miejscami wynosić poniżej 200 m.",
+     "od": "2026-12-26 12:00:00",
+     "do": "2026-12-27 10:00:00"
+    }
+   ]
+  },
+  "lubelskie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Wieprza wraz ze zb. Nielisz, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Wieprza wraz ze zbiornikiem Nielisz spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:52:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, zlewnia Bugu od ujścia Uherki do Krzyczewa, susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody na obszarze zlewni Bugu od ujścia Uherki do Krzyczewa spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zlewnia Bugu do ujścia Uherki (wraz ze zlewnią Uherki), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Bugu do ujścia Uherki (wraz ze zlewnią Uherki), spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2026-12-01 21:51:00",
+     "do": "2026-12-31 23:59:00"
+    }
+   ]
+  }
+ }
+}
