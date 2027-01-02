@@ -1,0 +1,48 @@
+{
+ "odczyt": "2027-01-02T20:20:31+01:00",
+ "zrodlo": "RSO, komunikaty.tvp.pl",
+ "wojewodztwa": {
+  "podkarpackie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "ALERT RCB - INTENSYWNE OPADY ŚNIEGU",
+     "skrot": "ALERT RCB - INTENSYWNE OPADY ŚNIEGU dla  powiatów : bieszczadzki, leski i sanocki",
+     "tresc": "Szanowni Państwo,\r\nzgodnie z rekomendacją IMGW i decyzją dyrektora RCB do użytkowników sieci telefonii komórkowych na terenie województwa podkarpackiego (powiaty: bieszczadzki, leski, sanocki) wysłano Alert RCB o treści: Pogoda: Dziś i jutro (02/03.01) prognozowane są intensywne opady śniegu. Zachowaj ostrożność na drogach i chodnikach. Śledź komunikaty pogodowe.",
+     "od": "2027-01-02 13:42:00",
+     "do": "2027-01-02 23:59:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Intensywne opady śniegu",
+     "skrot": "Woj. podkarpackie, IMGW-PIB wydał ostrzeżenie pierwszego stopnia o intensywnych opadach śniegu",
+     "tresc": "Województwo podkarpackie powiaty: brzozowski, dębicki, jarosławski, jasielski, Krosno, krośnieński, łańcucki, przemyski, Przemyśl, przeworski, ropczycko-sędziszowski, rzeszowski i strzyżowski. \r\nWystąpią opady śniegu, okresami o natężeniu umiarkowanym, miejscami powodujące przyrost pokrywy śnieżnej o 5 cm do 15 cm.",
+     "od": "2027-01-02 13:26:00",
+     "do": "2027-01-03 16:00:00"
+    },
+    {
+     "klasa": "inny",
+     "tytul": "Intensywne opady śniegu",
+     "skrot": "Woj. podkarpackie, IMGW-PIB wydał ostrzeżenie drugiego stopnia o intensywnych opadach śniegu",
+     "tresc": "Województwo podkarpackie powiaty: bieszczadzki, leski i sanocki. \r\nWystąpią opady śniegu o natężeniu umiarkowanym, okresami silnym, przeważnie powodujące przyrost pokrywy śnieżnej o 15 cm do 25 cm, a miejscami na terenach położonych powyżej 600 m n.p.m. od 30 cm do 45 cm. Wysoko w górach zawieje i zamiecie śnieżne.",
+     "od": "2027-01-02 13:26:00",
+     "do": "2027-01-03 16:00:00"
+    }
+   ]
+  },
+  "lubelskie": {
+   "status": "inny",
+   "komunikaty": [
+    {
+     "klasa": "inny",
+     "tytul": "Susza hydrologiczna",
+     "skrot": "lubelskie, Zlewnia Bugu do ujścia Uherki (wraz ze zlewnią Uherki), susza hydrologiczna",
+     "tresc": "W związku z występującymi niskimi przepływami wody, w kolejnych dniach na obszarze zlewni Bugu do ujścia Uherki (wraz ze zlewnią Uherki), spodziewane jest dalsze utrzymywanie się przepływów wody poniżej SNQ.",
+     "od": "2027-01-02 20:09:00",
+     "do": "2027-01-31 23:59:00"
+    }
+   ]
+  }
+ }
+}
